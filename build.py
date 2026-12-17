@@ -25,6 +25,13 @@ for key, label_en, label_zh in [('gmail', 'Gmail', 'Gmail'), ('academic', 'PKU E
     identity_links.append(f'<a href="{href}">{label}</a>')
     contact_links.append(f'<a class="email" href="{href}">{label} · {esc(email)}</a>')
 
+for key, name, detail in [('github', 'GitHub', 'GitHub · gxccc123'),
+                          ('google_scholar', 'Google Scholar', 'Google Scholar')]:
+    href = esc(data[key], quote=True)
+    attrs = f'href="{href}" target="_blank" rel="noopener noreferrer"'
+    identity_links.append(f'<a {attrs}>{esc(name)}</a>')
+    contact_links.append(f'<a {attrs}>{esc(detail)}</a>')
+
 papers = []
 for p in data['publications']:
     links = ''.join(f'<a href="{esc(link[1], quote=True)}" target="_blank" rel="noopener noreferrer">{esc(link[0])}</a>' for link in p['links'])
@@ -76,7 +83,7 @@ template = '''<!DOCTYPE html>
   <main id="main">
     <section class="hero" id="about" aria-labelledby="name">
       <div class="identity"><div class="name-line"><h1 id="name" data-en="@@name_en@@" data-zh="@@name_zh@@">@@name_en@@</h1><span class="name-zh" data-language="en" lang="zh-CN">@@name_zh@@</span></div><p class="role">@@pku@@ · @@role@@</p>
-      <div class="identity-links">@@identity_links@@<a href="https://github.com/gxccc123" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+      <div class="identity-links">@@identity_links@@</div></div>
       <div class="intro">
         <div data-language="en" lang="en">
           <p>I am an incoming PhD student at the <a href="https://www.aais.pku.edu.cn/" target="_blank" rel="noopener noreferrer">Academy for Advanced Interdisciplinary Studies</a>, Peking University, starting in 2027 under the supervision of <a href="http://www.muyadong.com" target="_blank" rel="noopener noreferrer">Prof. Yadong Mu</a>. I am currently completing my undergraduate studies in Intelligent Science and Technology at <a href="https://eecs.pku.edu.cn/" target="_blank" rel="noopener noreferrer">PKU EECS</a>.</p>
@@ -94,7 +101,7 @@ template = '''<!DOCTYPE html>
     <section class="section background" id="education" aria-labelledby="education-heading"><div class="education"><h2 id="education-heading">@@education_nav@@</h2>
       <div class="education-entry"><span class="education-date">2023 — 2027</span><h3>@@pku@@</h3><p>@@degree@@</p><p class="education-note">@@graduation@@</p></div>
     </div></section>
-    <section class="section contact" id="contact" aria-labelledby="contact-heading"><div><h2 id="contact-heading">@@contact_nav@@</h2><p>@@contact_desc@@</p></div><div class="contact-details">@@contact_links@@<a href="https://github.com/gxccc123" target="_blank" rel="noopener noreferrer">GitHub · gxccc123</a></div></section>
+    <section class="section contact" id="contact" aria-labelledby="contact-heading"><div><h2 id="contact-heading">@@contact_nav@@</h2><p>@@contact_desc@@</p></div><div class="contact-details">@@contact_links@@</div></section>
   </main>
   <footer><span data-en="© 2026 @@name_en@@" data-zh="© 2026 @@name_zh@@">© 2026 @@name_en@@</span><span>@@footer@@</span><a href="#about">@@backtop@@</a></footer>
 </div>
