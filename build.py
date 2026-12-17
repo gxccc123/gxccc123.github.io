@@ -88,7 +88,7 @@ template = '''<!DOCTYPE html>
         </div>
       </div>
     </section>
-    <section class="research section" id="research" aria-labelledby="research-heading"><div class="section-heading"><div><h2 id="research-heading">@@publications@@</h2></div><p class="section-aside">2025 — 2026</p></div>
+    <section class="research section" id="research" aria-labelledby="research-heading"><div class="section-heading"><div><h2 id="research-heading">@@publications@@</h2></div><p class="section-aside">2025 — 2027</p></div>
       <div class="papers">@@papers@@</div>
     </section>
     <section class="section background" id="education" aria-labelledby="education-heading"><div class="education"><h2 id="education-heading">@@education_nav@@</h2>

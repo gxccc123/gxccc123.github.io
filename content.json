@@ -9,39 +9,11 @@
   },
   "publications": [
     {
-      "id": "dexeyegrasp",
-      "short": "DexEyeGrasp",
-      "year": "2026",
-      "venue": "ICRA 2027 · Submitted",
-      "venue_zh": "ICRA 2027 · 已投稿",
-      "title": "DexEyeGrasp: Learning Dexterous Grasping in Clutter with FingerEye Observations",
-      "authors": "",
-      "show_authors": false,
-      "role_en": "Co-first Author",
-      "role_zh": "共同第一作者",
-      "en": "Dexterous grasping in dense clutter using fingertip-camera observations, teacher–student learning, self-supervised geometric prediction, and residual visual adaptation for sim-to-real transfer.",
-      "zh": "利用指尖相机观测、教师–学生学习、自监督几何预测与残差视觉适配，实现密集杂乱场景中的灵巧抓取与仿真到现实迁移。",
-      "links": [
-        [
-          "PDF",
-          "assets/papers/DexEyeGrasp.pdf"
-        ]
-      ],
-      "figure": "assets/papers/dexeyegrasp.png",
-      "figure_source": "assets/papers/DexEyeGrasp.pdf#page=1",
-      "figure_page": "assets/papers/DexEyeGrasp.pdf#page=1",
-      "figure_alt": "FingerEye cameras guide target search and dexterous grasping in dense clutter",
-      "figure_width": 1512,
-      "figure_height": 312,
-      "figure_number": 1,
-      "figure_kind": "teaser"
-    },
-    {
       "id": "jade",
       "short": "JADE",
-      "year": "2026",
-      "venue": "ICLR 2027 · Under review",
-      "venue_zh": "ICLR 2027 · 在审",
+      "year": "2027",
+      "venue": "ICLR 2027 · Accepted",
+      "venue_zh": "ICLR 2027 · 已录用",
       "title": "Vision-Language Models Are Joint Denoisers in Robotic Action Generation",
       "authors": "",
       "en": "JADE brings the vision-language model into the action denoising loop, using noisy action latents, gated cross-attention, and clean-latent supervision to jointly refine robot actions.",
@@ -64,9 +36,9 @@
     {
       "id": "uniwam",
       "short": "UniWAM",
-      "year": "2026",
-      "venue": "arXiv 2026 · Preprint",
-      "venue_zh": "arXiv 2026 · 预印本",
+      "year": "2027",
+      "venue": "ICLR 2027 · Accepted",
+      "venue_zh": "ICLR 2027 · 已录用",
       "title": "UniWAM: Unified World-Action Model",
       "authors": "Jiayi Chen, Wenxuan Song, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li",
       "role_en": "Core Contributor",
@@ -98,6 +70,69 @@
       "figure_width": 2200,
       "figure_height": 1105,
       "show_authors": false
+    },
+    {
+      "id": "crosswam",
+      "short": "CrossWAM",
+      "year": "2027",
+      "venue": "ICLR 2027 · Accepted",
+      "venue_zh": "ICLR 2027 · 已录用",
+      "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+      "authors": "Qiwei Li, Jun Guo, Xicheng Gong, Nan Sun, Peiyan Li, Xinghang Li, Tao Kong, Yadong Mu, Jiahuan Zhou",
+      "en": "CrossWAM predicts how objects and grippers will move, then uses new observations to correct the remaining actions. It transfers to unseen robots and camera viewpoints without target-robot demonstrations or fine-tuning.",
+      "zh": "CrossWAM 预测物体和夹爪的运动，并根据执行后的观测修正后续动作。无需目标机器人的示范数据或微调，即可迁移到未见过的机器人和相机视角。",
+      "links": [
+        [
+          "Paper",
+          "https://arxiv.org/abs/2612.05268"
+        ],
+        [
+          "PDF",
+          "https://arxiv.org/pdf/2612.05268"
+        ],
+        [
+          "Project",
+          "https://qiweili00.github.io/CrossWAM-Page/"
+        ],
+        [
+          "Code",
+          "https://github.com/qiweili00/CrossWAM"
+        ]
+      ],
+      "figure": "assets/papers/crosswam.jpg",
+      "figure_source": "https://qiweili00.github.io/CrossWAM-Page/static/images/pipeline.jpg",
+      "figure_page": "https://qiweili00.github.io/CrossWAM-Page/",
+      "figure_alt": "CrossWAM predicts future gripper traces and compares predicted frames with observations to refine actions during execution",
+      "figure_width": 2400,
+      "figure_height": 1049
+    },
+    {
+      "id": "dexeyegrasp",
+      "short": "DexEyeGrasp",
+      "year": "2026",
+      "venue": "ICRA 2027 · Submitted",
+      "venue_zh": "ICRA 2027 · 已投稿",
+      "title": "DexEyeGrasp: Learning Dexterous Grasping in Clutter with FingerEye Observations",
+      "authors": "",
+      "show_authors": false,
+      "role_en": "Co-first Author",
+      "role_zh": "共同第一作者",
+      "en": "Dexterous grasping in dense clutter using fingertip-camera observations, teacher–student learning, self-supervised geometric prediction, and residual visual adaptation for sim-to-real transfer.",
+      "zh": "利用指尖相机观测、教师–学生学习、自监督几何预测与残差视觉适配，实现密集杂乱场景中的灵巧抓取与仿真到现实迁移。",
+      "links": [
+        [
+          "PDF",
+          "assets/papers/DexEyeGrasp.pdf"
+        ]
+      ],
+      "figure": "assets/papers/dexeyegrasp.png",
+      "figure_source": "assets/papers/DexEyeGrasp.pdf#page=1",
+      "figure_page": "assets/papers/DexEyeGrasp.pdf#page=1",
+      "figure_alt": "FingerEye cameras guide target search and dexterous grasping in dense clutter",
+      "figure_width": 1512,
+      "figure_height": 312,
+      "figure_number": 1,
+      "figure_kind": "teaser"
     },
     {
       "id": "rotvla",
