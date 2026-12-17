@@ -82,7 +82,7 @@ template = '''<!DOCTYPE html>
   </header>
   <main id="main">
     <section class="hero" id="about" aria-labelledby="name">
-      <div class="identity"><div class="name-line"><h1 id="name" data-en="@@name_en@@" data-zh="@@name_zh@@">@@name_en@@</h1><span class="name-zh" data-language="en" lang="zh-CN">@@name_zh@@</span></div><p class="role">@@pku@@ · @@role@@</p>
+      <div class="identity"><div class="name-line"><h1 id="name" data-en="@@name_en@@" data-zh="@@name_zh@@">@@name_en@@</h1><span class="name-zh" data-language="en" lang="zh-CN">@@name_zh@@</span></div><p class="role">@@pku@@</p>
       <div class="identity-links">@@identity_links@@</div></div>
       <div class="intro">
         <div data-language="en" lang="en">
@@ -108,7 +108,7 @@ template = '''<!DOCTYPE html>
 </body></html>'''
 copy = {
 'research_nav':('Research','研究'), 'education_nav':('Education','教育背景'), 'contact_nav':('Contact','联系'),
-'pku':('Peking University','北京大学'), 'role':('Incoming PhD student · Starting 2027','即将入学的博士生 · 2027 年入学'),
+'pku':('Peking University','北京大学'),
 'cv':('CV / PDF','简历 / PDF'), 'intro_kicker':('Embodied intelligence','具身智能'),
 'headline':('Learning to perceive, reason, and act.','学习感知、推理与行动。'),
 'publications':('Selected papers','代表论文'), 'ongoing':('Ongoing research','在研工作'),

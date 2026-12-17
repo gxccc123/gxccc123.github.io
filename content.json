@@ -16,7 +16,7 @@
       "venue": "ICLR 2027",
       "venue_zh": "ICLR 2027",
       "title": "Vision-Language Models Are Joint Denoisers in Robotic Action Generation",
-      "authors": "",
+      "authors": "Xicheng Gong, Wenxuan Song, Chengze Liu, Qiwei Li, Qize Yu, Jiaolong Yang, Haoang Li, Yadong Mu",
       "en": "JADE brings the vision-language model into the action denoising loop, using noisy action latents, gated cross-attention, and clean-latent supervision to jointly refine robot actions.",
       "zh": "JADE 将视觉语言模型引入动作去噪循环，通过带噪动作潜变量、门控交叉注意力与干净潜变量监督，联合细化机器人动作。",
       "links": [
